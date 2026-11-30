@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Srushti Kharade - Java Full Stack & Angular Developer" />
+  <title>Srushti Kharade | Java Full Stack &amp; Angular Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">Srushti<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="blob b1"></span>
+      <span class="blob b2"></span>
+      <span class="dots d1"></span>
+      <span class="dots d2"></span>
+      <svg class="shape s-tri" viewBox="0 0 40 40"><polygon points="20,5 36,34 4,34" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>
+      <svg class="shape s-plus" viewBox="0 0 40 40"><path d="M20 6v28M6 20h28" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+      <svg class="shape s-ring" viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="none" stroke="currentColor" stroke-width="4"/></svg>
+      <svg class="shape s-squig" viewBox="0 0 80 24"><path d="M4 12 Q14 0 24 12 T44 12 T64 12 T84 12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+    </div>
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="hello">Hello, I'm <span class="wave">&#128075;</span></p>
+        <h1>Srushti Kharade</h1>
+        <p class="tagline">&#10024; Code. Coffee. Repeat. &#10024;</p>
+        <h2>Java Full Stack &amp; <span class="typed" id="typed"></span></h2>
+        <p class="hero-desc">
+          Senior Analyst at Capgemini with 3+ years of experience building scalable enterprise
+          applications using Java, Spring Boot, REST APIs and Angular. &#9749; Turning coffee into code and bugs into features (just kidding, into fixes!) &#128513;
+        </p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn btn-primary">Contact Me</a>
+          <a href="#projects" class="btn btn-outline">View Projects</a>
+        </div>
+        <div class="socials">
+          <a href="https://linkedin.com/in/srushtikharade" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+          <a href="mailto:kharadesrushti@gmail.com" aria-label="Email">@</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="avatar-wrap"><div class="avatar"><img src="profile.png" alt="Srushti Kharade" /></div></div>
+        <div class="float-card c1">Java</div>
+        <div class="float-card c2">Spring Boot</div>
+        <div class="float-card c3">Angular</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">About <span>Me</span> &#128105;&#8205;&#128187;</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a Java Full Stack Developer with 3 years of experience at Capgemini, working in Java,
+            Spring Boot, REST APIs and Angular. I enjoy backend development, API integration,
+            database operations and debugging, and I build scalable, maintainable enterprise applications.
+          </p>
+          <p>
+            I also specialize in Angular, creating responsive UIs and reusable components, and
+            integrating them with Spring Boot REST APIs. I work in Agile Scrum teams and care about
+            clean, high-quality code. &#10024;
+          </p>
+          <p>
+            Before my full-time role, I interned as a Front End Developer, where I led a team to build a
+            Virtual Reality project and presented the demo. I'm also actively exploring AI-assisted
+            development with GitHub Copilot, Claude and Spec-Driven Development (SDD). &#129302;
+          </p>
+          <div class="info-list">
+            <div class="info-item"><span class="info-icon">&#128100;</span><div><small>Name</small><strong>Srushti Kharade</strong></div></div>
+            <div class="info-item"><span class="info-icon">&#128188;</span><div><small>Role</small><strong>Senior Analyst</strong></div></div>
+            <div class="info-item wide"><span class="info-icon">&#9993;&#65039;</span><div><small>Email</small><strong><a href="mailto:kharadesrushti@gmail.com">kharadesrushti@gmail.com</a></strong></div></div>
+          </div>
+        </div>
+        <div class="stats reveal">
+          <div class="stat"><h3 data-count="3">0</h3><p>Years Experience</p></div>
+          <div class="stat"><h3 data-count="80">0</h3><p>SonarQube Issues Fixed</p></div>
+          <div class="stat"><h3 data-count="5">0</h3><p>Certifications</p></div>
+          <div class="stat"><h3 data-count="2">0</h3><p>Projects</p></div>
+        </div>
+      </div>
+
+      <h3 class="sub-title">Certifications &#127891;</h3>
+      <div class="cards cert-cards">
+        <div class="card reveal">Microsoft Certified: Azure AI Engineer Associate</div>
+        <div class="card reveal">AWS Certified Cloud Practitioner</div>
+        <div class="card reveal">Spring Framework Certification</div>
+        <div class="card reveal">GitHub Copilot Certification</div>
+        <div class="card reveal">Claude Certified Developer - Foundations</div>
+      </div>
+
+      <h3 class="sub-title">Achievements &#127942;</h3>
+      <div class="cards">
+        <div class="card reveal">1st Prize in a State-Level Technical Quiz Competition</div>
+        <div class="card reveal">1st Rank by SSWCOE in Poster Presentation Competition</div>
+      </div>
+
+      <h3 class="sub-title">Fun Facts &#129321;</h3>
+      <div class="cards">
+        <div class="card reveal">&#128027; I've squashed 80+ SonarQube issues, no insects were harmed.</div>
+        <div class="card reveal">&#128375;&#65039; Led a Virtual Reality project, so I've literally built other worlds.</div>
+        <div class="card reveal">&#128269; Debugging is my detective hobby: I love a good mystery.</div>
+        <div class="card reveal">&#128640; Always on a sprint, but I still find time for coffee.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section alt" id="experience">
+    <div class="container">
+      <h2 class="section-title">Work <span>Experience</span> &#128188;</h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="date">Dec 2023 – Present</span>
+            <h3>Senior Analyst</h3>
+            <h4>Capgemini Technology Services India Limited &middot; Client: Penske (24x7)</h4>
+            <ul>
+              <li>Built and maintained enterprise applications using Java, Spring Boot, Spring MVC, REST APIs and Angular, contributing to both backend services and frontend integration.</li>
+              <li>Designed and integrated REST APIs with Spring Boot and Spring MVC for seamless communication with Angular applications.</li>
+              <li>Implemented backend business logic, request validation, exception handling and database operations.</li>
+              <li>Developed responsive Angular UIs with TypeScript, HTML5, CSS3 and Bootstrap, and created reusable components to reduce code duplication.</li>
+              <li>Performed code reviews and resolved 80+ SonarQube issues, improving code quality and maintainability.</li>
+              <li>Conducted feature demonstrations for stakeholders during sprint reviews.</li>
+              <li>Collaborated with cross-functional teams to analyze requirements, troubleshoot defects and deliver within Agile Scrum sprints.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="date">Internship &middot; 4 Months</span>
+            <h3>Front End Developer Intern</h3>
+            <h4>Internship</h4>
+            <ul>
+              <li>Worked as a Front End Developer for 4 months, designing and building responsive web pages.</li>
+              <li>Developed a Virtual Reality (VR) project as part of the internship team.</li>
+              <li>Was selected as the team leader for the VR project, coordinating tasks and guiding team members.</li>
+              <li>Presented a live demo of the VR project to mentors and stakeholders.</li>
+              <li>Gained hands-on experience with HTML, CSS, JavaScript and team collaboration.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title">My <span>Projects</span> &#128736;&#65039;</h2>
+      <div class="project-grid">
+        <article class="project reveal">
+          <div class="project-icon">&#127947;</div>
+          <h3>Gym Management System</h3>
+          <div class="tags">
+            <span>Java</span><span>Spring Boot</span><span>Angular</span><span>MongoDB</span><span>JWT</span>
+          </div>
+          <ul>
+            <li>Built a role-based system using Spring Boot and Angular.</li>
+            <li>Designed REST APIs for trainer, member and equipment management.</li>
+            <li>Integrated the Angular frontend with backend services.</li>
+            <li>Implemented CRUD operations using MongoDB.</li>
+            <li>Secured the application with Spring Security and JWT authentication.</li>
+          </ul>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-icon">&#127979;</div>
+          <h3>Devasthan School Website</h3>
+          <div class="tags">
+            <span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>PHP</span><span>MySQL</span>
+          </div>
+          <ul>
+            <li>Developed a responsive school website.</li>
+            <li>Designed an admin dashboard for student records, staff information and school content.</li>
+            <li>Implemented CRUD functionality for student and school records.</li>
+            <li>Integrated MySQL for dynamic content management.</li>
+            <li>Performed application testing, validation and deployment.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section alt" id="skills">
+    <div class="container">
+      <h2 class="section-title">Technical <span>Skills</span> &#129504;</h2>
+      <div class="skills-grid">
+        <div class="skill-box reveal">
+          <h3>Backend</h3>
+          <div class="chips"><span>Java</span><span>Java 8</span><span>Spring Boot</span><span>Spring MVC</span><span>REST APIs</span><span>Microservices</span></div>
+        </div>
+        <div class="skill-box reveal">
+          <h3>Frontend</h3>
+          <div class="chips"><span>Angular</span><span>TypeScript</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>PrimeNG</span><span>RxJS</span></div>
+        </div>
+        <div class="skill-box reveal">
+          <h3>Databases</h3>
+          <div class="chips"><span>MySQL</span><span>MongoDB</span></div>
+        </div>
+        <div class="skill-box reveal">
+          <h3>Tools</h3>
+          <div class="chips"><span>Git</span><span>Bitbucket</span><span>GitHub</span><span>Jira</span><span>Postman</span><span>Swagger</span><span>VS Code</span><span>SonarQube</span><span>GitHub Copilot</span></div>
+        </div>
+        <div class="skill-box reveal">
+          <h3>Cloud &amp; AI</h3>
+          <div class="chips"><span>AWS</span><span>Copilot</span><span>Claude</span><span>Vercel</span><span>SDD (Spec-Driven Development)</span></div>
+        </div>
+        <div class="skill-box reveal">
+          <h3>Testing</h3>
+          <div class="chips"><span>JUnit</span></div>
+        </div>
+        <div class="skill-box reveal">
+          <h3>Methodologies</h3>
+          <div class="chips"><span>Agile Scrum</span><span>SDLC</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <div class="container">
+      <h2 class="section-title">My <span>Education</span> &#128218;</h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="date">Bachelor's Degree</span>
+            <h3>Bachelor of Engineering (Computer Engineering)</h3>
+            <h4>Shri Siddheshwar Women's College of Engineering, Solapur</h4>
+            <p>CGPA: 8.58/10</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="date">Diploma</span>
+            <h3>Diploma in Computer Engineering</h3>
+            <h4>S.E.S Polytechnic, Solapur</h4>
+            <p>Percentage: 85.20%</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="date">SSC</span>
+            <h3>SSC</h3>
+            <h4>Shri Siddheshwar Girls High School, Solapur</h4>
+            <p>Percentage: 77.80%</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section alt" id="contact">
+    <div class="container">
+      <h2 class="section-title">Get In <span>Touch</span> &#128236;</h2>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p>I'm open to new opportunities. Feel free to reach out!</p>
+          <a class="contact-item" href="mailto:kharadesrushti@gmail.com"><span>&#9993;</span> kharadesrushti@gmail.com</a>
+          <a class="contact-item" href="https://linkedin.com/in/srushtikharade" target="_blank" rel="noopener noreferrer"><span>in</span> linkedin.com/in/srushtikharade</a>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <input type="text" id="name" placeholder="Your Name" required maxlength="100" />
+          <input type="email" id="email" placeholder="Your Email" required maxlength="100" />
+          <textarea id="message" rows="5" placeholder="Your Message" required maxlength="1000"></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Srushti Kharade. All rights reserved. Made with &#10084;&#65039; and a lot of &#9749;</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">&uarr;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
